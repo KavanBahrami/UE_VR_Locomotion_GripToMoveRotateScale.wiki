@@ -1,0 +1,1 @@
+Welcome to the UE_VR_Locomotion_GripToMoveRotateScale wiki!
